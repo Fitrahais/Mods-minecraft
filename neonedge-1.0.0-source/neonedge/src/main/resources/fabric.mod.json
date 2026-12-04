@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "neonedge",
+  "version": "${version}",
+  "name": "NeonEdge PvP",
+  "description": "Custom texture, tampilan senjata, dan kill effects untuk PvP. Murni kosmetik, client-side.",
+  "authors": ["NeonEdge"],
+  "license": "MIT",
+  "icon": "assets/neonedge/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.neonedge.mc.NeonEdgeClient"]
+  },
+  "mixins": ["neonedge.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

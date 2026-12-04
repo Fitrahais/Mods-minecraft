@@ -1,0 +1,7 @@
+{
+  "kill.zap": { "sounds": ["neonedge:kill/zap"] },
+  "kill.boom": { "sounds": ["neonedge:kill/boom"] },
+  "kill.shatter": { "sounds": ["neonedge:kill/shatter"] },
+  "kill.soul": { "sounds": ["neonedge:kill/soul"] },
+  "kill.chime": { "sounds": ["neonedge:kill/chime"] }
+}
